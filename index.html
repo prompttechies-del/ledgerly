@@ -1,102 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ledgerly: Finance on Autopilot (concept)</title>
-<meta name="description" content="Ledgerly, a SaaS finance product concept designed by TECHIES STUDIO.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledgerly: Get Your Sundays Back (concept)</title>
+<meta name="description" content="Ledgerly, a finance SaaS concept by TECHIES STUDIO.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#0e1430;--violet:#5b4bff;--mint:#22c79a;--bg:#f7f8fc;--line:#e4e7f2;--muted:#667092}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-h1,h2,h3{line-height:1.1;letter-spacing:-.02em;font-weight:800}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3{line-height:1.08;letter-spacing:-.025em;font-weight:800}
+.s{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;color:var(--violet);letter-spacing:0}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+[data-r]{opacity:0;transform:translateY(30px);transition:.9s}[data-r].in{opacity:1;transform:none}
+nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
 .logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--violet),var(--mint))}
-nav ul{display:flex;gap:28px;list-style:none}nav a{color:var(--muted);text-decoration:none;font-weight:500}
-.btn{display:inline-block;background:var(--violet);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font:inherit;font-weight:700}
-.btn.light{background:#fff;color:var(--ink);border:1px solid var(--line)}
-.hero{text-align:center;padding:80px 0 0}
-.pill{display:inline-block;background:#ece9ff;color:var(--violet);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:22px}
-.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);max-width:860px;margin:0 auto}
-.hero h1 span{background:linear-gradient(90deg,var(--violet),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{max-width:580px;margin:22px auto 32px;color:var(--muted);font-size:1.12rem}
-.dash{margin:60px auto 0;max-width:980px;background:#fff;border:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 30px 80px rgba(14,20,48,.12);padding:24px;display:grid;grid-template-columns:180px 1fr;gap:22px;text-align:left}
-.side div{padding:9px 12px;border-radius:8px;color:var(--muted);font-size:.9rem;font-weight:500}
-.side div.on{background:#f0eeff;color:var(--violet)}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.kpi{border:1px solid var(--line);border-radius:12px;padding:14px}
-.kpi small{color:var(--muted)}
-.kpi b{display:block;font-size:1.5rem}
-.kpi em{font-style:normal;color:var(--mint);font-size:.8rem;font-weight:700}
-.chart{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px;height:190px;display:flex;align-items:flex-end;gap:10px}
-.chart span{flex:1;background:linear-gradient(var(--violet),#8f84ff);border-radius:6px 6px 0 0;animation:grow 1.2s ease both}
-.chart span:nth-child(3n){background:linear-gradient(var(--mint),#7fe3c6)}
-@keyframes grow{from{height:0!important}}
-section{padding:96px 0}
-.center{text-align:center;max-width:640px;margin:0 auto 46px}
-.center h2{font-size:clamp(2rem,4vw,3rem)}
-.center p{color:var(--muted);margin-top:12px}
-.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.feat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
-.feat .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#f0eeff;color:var(--violet);font-weight:800;margin-bottom:18px}
-.feat h3{font-size:1.2rem;margin-bottom:8px}
-.feat p{color:var(--muted);font-size:.95rem}
-.logos{display:flex;justify-content:center;flex-wrap:wrap;gap:46px;color:#a4abc6;font-weight:800;font-size:1.2rem;letter-spacing:.04em}
-.pricing{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:780px;margin:0 auto}
-.price{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px}
-.price.pro{background:var(--ink);color:#fff;border:0}
-.price .amt{font-size:2.6rem;font-weight:800;margin:10px 0}
-.price .amt small{font-size:1rem;color:var(--muted)}
-.price ul{list-style:none;margin:16px 0 26px}
-.price li{padding:6px 0}.price li::before{content:"✓ ";color:var(--mint);font-weight:800}
-footer{padding:40px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
-@media(max-width:860px){nav ul{display:none}.dash{grid-template-columns:1fr}.side{display:none}.feats,.pricing{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}}
+.btn{display:inline-block;background:var(--violet);color:#fff;padding:13px 24px;border-radius:10px;text-decoration:none;font-weight:700;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn.l{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:50px 0 90px}
+.hero h1{font-size:clamp(2.8rem,5.6vw,4.8rem)}
+.hero p{color:var(--muted);font-size:1.15rem;margin:22px 0 30px;max-width:480px}
+.hero .ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.float{position:absolute;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 20px 50px rgba(14,20,48,.18);font-size:.85rem}
+.float b{display:block;font-size:1.3rem}.f1{left:-20px;bottom:40px}.f2{right:18px;top:24px}
+.f1 b{color:var(--mint)}
+section{padding:100px 0}
+.tag{color:var(--violet);font-weight:700;font-size:.85rem;margin-bottom:12px}
+h2{font-size:clamp(2.1rem,4.2vw,3.4rem);margin-bottom:18px}
+.story{background:var(--ink);color:#fff}
+.story .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.story p{color:#b9c0dd;margin-bottom:16px;font-size:1.05rem}
+.story .s{color:#a89fff}
+.sun{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:20px}
+.sun div{aspect-ratio:1;border-radius:10px;display:grid;place-items:center;font-size:.75rem;font-weight:700;background:#1c2448;color:#7d86b0}
+.sun div.x{background:#ff5d6c;color:#fff}.sun div.ok{background:var(--mint);color:#fff}
+.calc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;box-shadow:0 30px 80px rgba(14,20,48,.08)}
+label{display:block;font-weight:700;margin:22px 0 8px}label span{float:right;color:var(--violet)}
+input[type=range]{width:100%;accent-color:var(--violet)}
+.out{background:linear-gradient(135deg,var(--violet),#7b5bff);color:#fff;border-radius:18px;padding:34px}
+.out b{display:block;font-size:3.4rem;letter-spacing:-.03em}.out small{opacity:.85}
+.out hr{border:0;border-top:1px solid rgba(255,255,255,.25);margin:20px 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.stp{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px}
+.stp i{font-style:normal;font-weight:800;color:var(--violet);font-size:.85rem}.stp h3{margin:10px 0 8px;font-size:1.25rem}.stp p{color:var(--muted);font-size:.95rem}
+.rev{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;max-width:900px;margin:0 auto}
+.rev .ph{width:220px;height:220px;border-radius:50%}
+.rev p{font-family:"Instrument Serif",serif;font-style:italic;font-size:2rem;line-height:1.25;margin-bottom:16px}
+.rev span{color:var(--muted)}
+.cta{text-align:center;background:#fff}.cta p{color:var(--muted);margin:0 auto 28px;max-width:500px}
+footer{padding:34px 0;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}footer a{color:var(--muted)}
+@media(max-width:880px){.hero,.story .w,.calc,.rev{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.f1{left:12px}.calc{padding:26px}}
 </style>
 </head>
 <body>
-<nav class="wrap"><a class="logo" href="#"><i></i>Ledgerly</a>
-<ul><li><a href="#features">Features</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#">Customers</a></li></ul>
-<a class="btn" href="#pricing">Start free</a></nav>
+<nav class="w"><a class="logo" href="#"><i></i>Ledgerly</a><a class="btn" href="#calc">See what you'd save</a></nav>
 
-<section class="hero" style="padding-bottom:0"><div class="wrap">
-<span class="pill">New · AI invoice matching</span>
-<h1>Your business finances, <span>on autopilot.</span></h1>
-<p>Ledgerly connects your bank, invoices and GST filings in one place, so you close the books in hours instead of weeks.</p>
-<a class="btn" href="#pricing">Start 14-day trial</a> <a class="btn light" href="#features">See how it works</a>
-<div class="dash" aria-label="Product preview">
-<div class="side"><div class="on">Overview</div><div>Invoices</div><div>Expenses</div><div>Payroll</div><div>Tax &amp; GST</div><div>Reports</div></div>
-<div><div class="kpis">
-<div class="kpi"><small>Cash balance</small><b>₹48.2L</b><em>▲ 12.4%</em></div>
-<div class="kpi"><small>Receivables</small><b>₹9.6L</b><em>▲ 3.1%</em></div>
-<div class="kpi"><small>Burn / month</small><b>₹6.1L</b><em>▼ 4.8%</em></div></div>
-<div class="chart" aria-hidden="true"><span style="height:40%"></span><span style="height:55%"></span><span style="height:48%"></span><span style="height:66%"></span><span style="height:60%"></span><span style="height:78%"></span><span style="height:72%"></span><span style="height:88%"></span><span style="height:82%"></span><span style="height:95%"></span></div>
-</div></div>
+<header class="w hero">
+<div><p class="tag">Accounting for small businesses</p>
+<h1>Get your <span class="s">Sundays</span> back.</h1>
+<p>Ledgerly does the bookkeeping, invoice chasing and GST prep you've been doing at the kitchen table every weekend.</p>
+<a class="btn" href="#calc">Calculate my time back</a> <a class="btn l" href="#story">Our story</a></div>
+<div class="ph"><img src="img/founder.webp" alt="Business owner working on a laptop"><div class="float f2">Invoice #1042<b>Paid ✓</b></div><div class="float f1">Saved this month<b>+14 hours</b></div></div>
+</header>
+
+<section class="story" id="story"><div class="w">
+<div class="ph" style="border-radius:24px;aspect-ratio:1" data-r><img src="img/hero.webp" alt="Hands typing on a laptop beside coffee" loading="lazy"></div>
+<div data-r><p class="tag" style="color:#a89fff">Why Ledgerly exists</p>
+<h2>Meera loved baking.<br>She hated <span class="s">Sundays</span>.</h2>
+<p>Meera ran a bakery in Pune. Six days a week she baked. On the seventh she sat with receipts, bank statements and a spreadsheet that never quite balanced.</p>
+<p>Her brother, a software engineer, built her a tool to match payments to invoices automatically. Then her friends wanted it. Then their friends did.</p>
+<p>That tool became Ledgerly.</p>
+<div class="sun" aria-label="Meera's Sundays: before and after">
+<div class="x">Sun</div><div class="x">Sun</div><div class="x">Sun</div><div class="x">Sun</div><div class="ok">Sun</div><div class="ok">Sun</div><div class="ok">Sun</div></div>
+<p style="font-size:.85rem;margin-top:10px">Red: Sundays lost to spreadsheets. Green: Sundays after Ledgerly.</p></div>
 </div></section>
 
-<section style="padding:60px 0"><div class="wrap logos" aria-label="Example customer types"><span>NOVA</span><span>KITECO</span><span>BRIGHTLY</span><span>ORBITAL</span><span>FARMHOUSE</span></div></section>
-
-<section id="features"><div class="wrap">
-<div class="center"><h2>Everything finance, nothing extra.</h2><p>Built for founders and small finance teams who would rather grow the business than chase spreadsheets.</p></div>
-<div class="feats">
-<div class="feat"><div class="ic">⇄</div><h3>Auto bank sync</h3><p>Transactions flow in every hour and categorise themselves.</p></div>
-<div class="feat"><div class="ic">✦</div><h3>AI invoice matching</h3><p>Payments matched to invoices automatically, with a clear audit trail.</p></div>
-<div class="feat"><div class="ic">%</div><h3>GST-ready reports</h3><p>File-ready GSTR summaries generated at the end of every month.</p></div>
-<div class="feat"><div class="ic">◷</div><h3>Cash forecasting</h3><p>See your runway 12 months ahead and plan hires with confidence.</p></div>
-<div class="feat"><div class="ic">✉</div><h3>Smart reminders</h3><p>Polite payment nudges sent to clients on your schedule.</p></div>
-<div class="feat"><div class="ic">⚿</div><h3>Bank-grade security</h3><p>Encryption at rest and in transit, plus role-based access.</p></div>
+<section id="calc"><div class="w">
+<p class="tag">Your numbers</p><h2>How much is your weekend worth?</h2>
+<div class="calc" data-r>
+<div>
+<label>Invoices you send per month <span id="vi"></span></label><input type="range" id="inv" min="10" max="500" value="80">
+<label>Hours on bookkeeping each week <span id="vh"></span></label><input type="range" id="hrs" min="1" max="20" value="6">
+<label>What your hour is worth (₹) <span id="vr"></span></label><input type="range" id="rate" min="300" max="5000" step="100" value="1200">
+</div>
+<div class="out"><small>Ledgerly gives you back</small><b id="oh"></b><small>hours a month</small><hr><small>That's worth</small><b id="ov"></b><small>a year, for ₹2,499 a month.</small></div>
 </div></div></section>
 
-<section id="pricing" style="background:#fff"><div class="wrap">
-<div class="center"><h2>Simple pricing.</h2><p>Start free. Upgrade when you're ready.</p></div>
-<div class="pricing">
-<div class="price"><h3>Starter</h3><div class="amt">₹0<small>/month</small></div><ul><li>1 bank account</li><li>50 invoices / month</li><li>Basic reports</li></ul><a class="btn light" href="#">Get started</a></div>
-<div class="price pro"><h3>Growth</h3><div class="amt">₹2,499<small>/month</small></div><ul><li>Unlimited accounts</li><li>AI matching &amp; forecasting</li><li>GST filing exports</li></ul><a class="btn" href="#">Start trial</a></div>
+<section style="padding-top:0"><div class="w">
+<p class="tag">How it works</p><h2>Three steps. Ten minutes.</h2>
+<div class="steps">
+<div class="stp" data-r><i>01</i><h3>Connect your bank</h3><p>Read-only and encrypted. Transactions start flowing in within the hour.</p></div>
+<div class="stp" data-r><i>02</i><h3>Ledgerly matches it</h3><p>AI pairs payments with invoices and sorts expenses into the right categories.</p></div>
+<div class="stp" data-r><i>03</i><h3>You check and file</h3><p>Review in five minutes, export GST summaries, and close the laptop.</p></div>
 </div></div></section>
 
-<footer><div class="wrap">© 2026 Ledgerly. A design concept by TECHIES STUDIO, not a real product. Figures and brands shown are placeholders.</div></footer>
+<section><div class="w rev" data-r>
+<div class="ph"><img src="img/founder.webp" alt="" loading="lazy" style="object-position:30%"></div>
+<div><p>"I used to dread month-end. Now it takes twenty minutes, and I spend Sundays with my kids."</p><span>Kavya Iyer · owner, Brew &amp; Bloom Café (fictional)</span></div>
+</div></section>
+
+<section class="cta"><div class="w" data-r>
+<h2>Start this Sunday.</h2><p>14 days free. No card needed. Cancel in one click.</p>
+<a class="btn" href="#" onclick="alert('This is a design concept by TECHIES STUDIO.');return false">Start my free trial</a></div></section>
+
+<footer><div class="w">© 2026 Ledgerly. A design concept by TECHIES STUDIO; the product, people and figures are fictional. <span id="cr"></span></div></footer>
+<script>
+const f=n=>n.toLocaleString('en-IN');
+function calc(){const i=+inv.value,h=+hrs.value,r=+rate.value;vi.textContent=i;vh.textContent=h+' h';vr.textContent='₹'+f(r);
+const saved=Math.round(h*4.3*0.8+i*0.03);oh.textContent=saved;ov.textContent='₹'+f(saved*r*12)}
+[inv,hrs,rate].forEach(e=>e.oninput=calc);calc();
+document.querySelectorAll('[data-r]').forEach(e=>new IntersectionObserver(([x],o)=>{if(x.isIntersecting){e.classList.add('in');o.disconnect()}},{threshold:.15}).observe(e));
+fetch('img/credits.json').then(r=>r.json()).then(c=>cr.innerHTML='Photos: '+c.map(i=>`<a href="${i.source}">${i.creator}</a> (${i.license})`).join(' · '));
+</script>
 </body>
 </html>
